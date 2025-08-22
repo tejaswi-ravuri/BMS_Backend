@@ -89,6 +89,7 @@ exports.addUser = async (req, res) => {
     res.status(500).json({ error: "Server error" });
   }
 };
+
 exports.getAllUsers = async (req, res) => {
   try {
     const role = req.role; // assuming this is set by middleware

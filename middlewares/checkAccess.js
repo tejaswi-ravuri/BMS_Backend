@@ -13,7 +13,6 @@ module.exports = (req, res, next) => {
       return res.status(401).json({ error: "Invalid or expired token" });
     }
 
-    console.log("Decoded Token:", decoded);
     (req.user = decoded.userId), (req.role = decoded.role);
     next();
   });

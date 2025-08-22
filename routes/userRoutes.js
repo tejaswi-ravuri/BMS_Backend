@@ -14,7 +14,7 @@ router.use(checkAccess);
 router.get("/getUserInfo", getUserInfo);
 router.post("/addUser", addUser);
 router.get("/getAllUsers", getAllUsers);
-router.put("/updateUser", updateUser);
+router.put("/updateUser/:userId", updateUser);
 router.delete("/deleteUser", deleteUser);
 
 module.exports = router;
